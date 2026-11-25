@@ -1,2 +1,89 @@
 # AFMDD
-AlphaFold Models in Drug Discovery
+<br><b>AlphaFold Models in Drug Discovery</b></br>
+Editor: <a href="https://www.scopus.com/authid/detail.uri?authorId=7006435557" title = "Scopus ID: 7006435557">Dr. Walter Filgueira de Azevedo, Jr.</a> Proposed date: January 31, 2027.
+<br> </br>
+AlphaFold is a major game changer in the study of computational models of protein structures. This technique employs deep learning methods to build 3D models of proteins based on their primary sequence. This influential work in computational biology received recognition through the Nobel Prize in Chemistry in 2024.
+The AlphaFold revolution has benefited from biological data provided by genome and proteome projects. The structural data available for protein structures is the source of training sets employed in the AlphaFold approach. AlphaFold populates unexplored areas of the protein structure space, which furnishes material to expand the number of drug targets available for docking simulations.
+This book brings tutorials focused on AlphaFold models. Each tutorial describes the development of machine learning models to predict binding affinity based on the atomic coordinates of protein-ligand complexes. All complexes employ AlphaFold models for the protein part. Docking simulations generate the coordinates of the ligands bound to the protein targets. All codes and datasets discussed in this book are available here.
+<br> </br>
+<h2>Chapters</h2>
+<h3><b>Chapter 01: Combining Scikit-Learn Regressors and AlphaFold</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre><a href = "https://colab.research.google.com/drive/1ZeTOrDtUw1ZNzHvHIzuL6l4I1mmcf5Fg?usp=sharing" title = "BindingDB4AIM_AFMDD_01.ipynb">BindingDB4AIM_AFMDD_01.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1mxINcFkJkjJGARUXyjxQUAaJH6mSISKQ?usp=sharing" title = "MVD4AIM_AFMDD_01.ipynb">MVD4AIM_AFMDD_01.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1FJ4wuch89guu__s1bVmvhEjGCSCyDKrw?usp=sharing" title = "BaseX4AIM_AFMDD_01.ipynb">BaseX4AIM_AFMDD_01.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1bVItpxAa5-_6xgL8fYOdUGM_st-TvJJ7?usp=sharing" title = "EDOME4AIM_AFMDD_01.ipynb">EDOME4AIM_AFMDD_01.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1HBpY39w7F3PMQYPNjEYz5BJQheU0Okzs?usp=sharing" title = "Regressors4PLSF_AFMDD_01.ipynb">Regressors4PLSF_AFMDD_01.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1MvSru9gj85_inPOUwW8sbu5IxB6IYgD6?usp=sharing" title = "EDOME2D4AIM_AFMDD_01.ipynb">EDOME2D4AIM_AFMDD_01.ipynb</a>
+</pre>
+<h3><b>Chapter 02: Lasso Regressor and AlphaFold to Predict Inhibition</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1cGyenMsMIcmKcjaycDT0EW04ZG2hXjyq?usp=sharing" title = "BindingDB4AIM_AFMDD_02.ipynb">BindingDB4AIM_AFMDD_02.ipynb</a>
+<a href = "https://colab.research.google.com/drive/11nK7jiapCyVzB0s39dnUKDm6vgrKSDqc?usp=sharing" title = "MVD4AIM_AFMDD_02.ipynb">MVD4AIM_AFMDD_02.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1aBtS5ghsqlYyJTAOtcSZjWXJGY-XIN8U?usp=sharing" title = "BaseX4AIM_AFMDD_02.ipynb">BaseX4AIM_AFMDD_02.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1dhKOjC2__DMMqPSp3Tkt8D0EeN1l0Hhg?usp=sharing" title = "EDOME4AIM_AFMDD_02.ipynb">EDOME4AIM_AFMDD_02.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1cGtMnaUWhaHUxq2o4lXOx6wyhD8zxqwj?usp=sharing" title = "Regressors4PLSF_AFMDD_02.ipynb">Regressors4PLSF_AFMDD_02.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1-7SPOxo6_nhkLc8NMp9YzmNd3NNpvau4?usp=sharing" title = "EDOME2D4AIM_AFMDD_02.ipynb">EDOME2D4AIM_AFMDD_02.ipynb</a>
+</pre>
+<h3><b>Chapter 03: Calculating CDK19 Inhibition with Ridge Regressor</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1I8BlHERXLWVkEW-DlLhUDWolAOKOPAl-?usp=sharing" title = "BindingDB4AIM_AFMDD_03.ipynb">BindingDB4AIM_AFMDD_03.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1uGHR2w826MdTO3bVh0yD9Pr4cu0ShUyO?usp=sharing" title = "MVD4AIM_AFMDD_03.ipynb">MVD4AIM_AFMDD_03.ipynb</a>
+<a href = "https://colab.research.google.com/drive/18Kcax8Up6S3gscuSS09N2ice6ftTvGH4?usp=sharing" title = "BaseX4AIM_AFMDD_03.ipynb">BaseX4AIM_AFMDD_03.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1RXklgxK-Sh6gnTeQrq9oPcSX27_dN0j0?usp=sharing" title = "EDOME4AIM_AFMDD_03.ipynb">EDOME4AIM_AFMDD_03.ipynb</a>
+<a href = "https://colab.research.google.com/drive/17LK90qiw5-zdXg-tLPVaUFCYrB4BXOZa?usp=sharing" title = "Regressors4PLSF_AFMDD_03.ipynb">Regressors4PLSF_AFMDD_03.ipynb</a>
+<a href = "https://colab.research.google.com/drive/17QXzvMVXRqyUi1mqGhLU4N1QSSHI-ENc?usp=sharing" title = "EDOME2D4AIM_AFMDD_03.ipynb">EDOME2D4AIM_AFMDD_03.ipynb</a>
+</pre>
+<h3><b>Chapter 04: Elastic Net and AlphaFold for Calculating Affinity</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1O7UMg2kejkG_P9euSPMybkUpJhEvJRkh?usp=sharing" title = "BindingDB4AIM_AFMDD_04.ipynb">BindingDB4AIM_AFMDD_04.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1uL-he6CW-TWVxGbAac7-UyvGh48HB_zp?usp=sharing" title = "MVD4AIM_AFMDD_04.ipynb">MVD4AIM_AFMDD_04.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1NbzIgeSL78VmQ2j5qHzUIKW_KEhnept9?usp=sharing" title = "BaseX4AIM_AFMDD_04.ipynb">BaseX4AIM_AFMDD_04.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1EWE467rw7qoPbrtCJOdZaZVTEeoHgFwK?usp=sharing" title = "EDOME4AIM_AFMDD_04.ipynb">EDOME4AIM_AFMDD_04.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1doFvfpl2GuyoGnPKvLuvMuM2dnZwbxvx?usp=sharing" title = "Regressors4PLSF_AFMDD_04.ipynb">Regressors4PLSF_AFMDD_04.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1CfKLuZkF3acl66N36YayfobDpzILDQP-?usp=sharing" title = "EDOME2D4AIM_AFMDD_04.ipynb">EDOME2D4AIM_AFMDD_04.ipynb</a>
+</pre>
+<h3><b>Chapter 05: Gradient Descent to Determine CDK19 Inhibition</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/191oe0SbdjPO19QLll0pv_mERDERGsvFK?usp=sharing" title = "BindingDB4AIM_AFMDD_05.ipynb">BindingDB4AIM_AFMDD_05.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1FCJPUCi8Zb0XHC9RmbOSVRfSk8sh_x8C?usp=sharing" title = "MVD4AIM_AFMDD_05.ipynb">MVD4AIM_AFMDD_05.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1TQKecGB8id3Qvwjou37oGBe2a4laIdxL?usp=sharing" title = "BaseX4AIM_AFMDD_05.ipynb">BaseX4AIM_AFMDD_05.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1TNzuSQn5xa1j2gRSve0COFUvPiOIgpVw?usp=sharing" title = "EDOME4AIM_AFMDD_05.ipynb">EDOME4AIM_AFMDD_05.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1VlmKF5TA44WKOhGgsvLpTLGLqS6L8aC1?usp=sharing" title = "Regressors4PLSF_AFMDD_05.ipynb">Regressors4PLSF_AFMDD_05.ipynb</a>
+<a href = "https://colab.research.google.com/drive/138_ksHzRVuXK5iLGm-r794zG1073uxCf?usp=sharing" title = "EDOME2D4AIM_AFMDD_05.ipynb">EDOME2D4AIM_AFMDD_05.ipynb</a>
+</pre>
+<h3><b>Chapter 06: Decision Tree Regression Applied to CDK19</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1ntGv7DXyc4mOejcZqMRkdXgwGwp_fqx8?usp=sharing" title = "BindingDB4AIM_AFMDD_06.ipynb">BindingDB4AIM_AFMDD_06.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1sREVZvZwqeH4bXqH_QT7RQ107Cfxbrta?usp=sharing" title = "MVD4AIM_AFMDD_06.ipynb">MVD4AIM_AFMDD_06.ipynb</a>
+<a href = "https://colab.research.google.com/drive/18JbyBXxTag5INRQsMaAmdSmIKu4vn4C2?usp=sharing" title = "BaseX4AIM_AFMDD_06.ipynb">BaseX4AIM_AFMDD_06.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1b5Sg0HPUtWCd0RASulhf7Mz8K3-iYGnd?usp=sharing" title = "EDOME4AIM_AFMDD_06.ipynb">EDOME4AIM_AFMDD_06.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1cISiE7VYy9ty1hyTwFzKn7ewkJ8esWhz?usp=sharing" title = "Regressors4PLSF_AFMDD_06.ipynb">Regressors4PLSF_AFMDD_06.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1u5MCX4t1SDt_wsorG2fVuDGp737TbsZY?usp=sharing" title = "EDOME2D4AIM_AFMDD_06.ipynb">EDOME2D4AIM_AFMDD_06.ipynb</a>
+</pre>
+<h3><b>Chapter 07: Predicting CDK19 Inhibition with Extra Tree Regressor</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1ytqV7oSJju3XxLpQOMTDC_LW4MfLLRYi?usp=sharing" title = "BindingDB4AIM_AFMDD_07.ipynb">BindingDB4AIM_AFMDD_07.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1iBAcN6NEWAzG1yQMIsClO9roxwRkSzvO?usp=sharing" title = "MVD4AIM_AFMDD_07.ipynb">MVD4AIM_AFMDD_07.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1KPz0SMwpbV4COc1h-X72wt_i8FWrQIAs?usp=sharing" title = "BaseX4AIM_AFMDD_07.ipynb">BaseX4AIM_AFMDD_07.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1nHKMyMfYMOS5W57FMs9cwkahw2WR_bYt?usp=sharing" title = "EDOME4AIM_AFMDD_07.ipynb">EDOME4AIM_AFMDD_07.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1kcwgcYPUg0Kkw_OuUTCx6e6gSDiXyA0L?usp=sharing" title = "Regressors4PLSF_AFMDD_07.ipynb">Regressors4PLSF_AFMDD_07.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1tdlu2W9s5PG-QrQSZv1H6Q49mm0jpaRt?usp=sharing" title = "EDOME2D4AIM_AFMDD_07.ipynb">EDOME2D4AIM_AFMDD_07.ipynb</a>
+</pre>
+<br> </br>
+<h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
+<a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
+<img src="https://drive.usercontent.google.com/download?id=1rL_DWbMj6timTlYlhn9Hwm1acq8AU4QV&export=view&authuser=0" height=24 alt="Link to Google Scholar"></a>  
+<a href="https://www.scopus.com/authid/detail.uri?authorId=7006435557" title = "Link to Scopus">
+<img src="https://drive.usercontent.google.com/download?id=1URGO8UDkZV_4wX_4c0_gUvhEjfnUyqCQ&export=view&authuser=0" height=24 alt="Link to Scopus"></a>
+<a href="https://heyzine.com/flip-book/270be6d28b.html" title = "Link to Curriculum Vitae (Flipbook)">
+<img src="https://drive.usercontent.google.com/download?id=17kToUZlwbJ4PgorpUY7EGQA1lFnR_2Gh&export=view&authuser=0" height=24 alt="Link to Curriculum Vitae (Flipbook)"></a> 
+
+<br> </br>
+
