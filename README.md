@@ -160,8 +160,6 @@ This book brings tutorials focused on AlphaFold models. Each tutorial describes 
 <a href = "https://colab.research.google.com/drive/17wpYY7XjOuk536idqmjD5sWXfFCQy8QK?usp=sharing" title = "Regressors4PLSF_AFMDD_16.ipynb">Regressors4PLSF_AFMDD_16.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1szxAdIhB-pixWYg66FWGhN2XzNYkmZKE?usp=sharing" title = "EDOME2D4AIM_AFMDD_16.ipynb">EDOME2D4AIM_AFMDD_16.ipynb</a>
 </pre>
-
-
 <h3><b>Chapter 17: XGBoost for Scoring Function Development</b></h3>
 <b>Jupyter Notebooks (Google Colab)</b>
 <pre>
@@ -172,9 +170,16 @@ This book brings tutorials focused on AlphaFold models. Each tutorial describes 
 <a href = "https://colab.research.google.com/drive/1Mgc0C7DOOMxmUFIl8vCdYaTqV_a9WQMR?usp=sharing" title = "Regressors4PLSF_AFMDD_17.ipynb">Regressors4PLSF_AFMDD_17.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1cvzZtbChwigqEJ98FmfqIL33Wh4wRqUy?usp=sharing" title = "EDOME2D4AIM_AFMDD_17.ipynb">EDOME2D4AIM_AFMDD_17.ipynb</a>
 </pre>
-
-
-
+<h3><b>Chapter 18: Stacking Boosting Methods to Predict Affinity</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1KqY4YwpT7dQUwi-TeJypUXfc8sWGFxrD?usp=sharing" title = "BindingDB4AIM_AFMDD_18.ipynb">BindingDB4AIM_AFMDD_18.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1j_msuFmBCHoyosrpE52qd4b5zKGLaxt_?usp=sharing" title = "MVD4AIM_AFMDD_18.ipynb">MVD4AIM_AFMDD_18.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1EYb8nDeHw-7kObIc0aUq192R7rYWoRkl?usp=sharing" title = "BaseX4AIM_AFMDD_18.ipynb">BaseX4AIM_AFMDD_18.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1p8eiNelhwUJMGBDNxKG4WUnU2IToeuFk?usp=sharing" title = "EDOME4AIM_AFMDD_18.ipynb">EDOME4AIM_AFMDD_18.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1TkxEDPmj-D93SaFuexOHKF68v8FKl9kc?usp=sharing" title = "Regressors4PLSF_AFMDD_18.ipynb">Regressors4PLSF_AFMDD_18.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1YXy4EfOF4thBBRIb_Nmzy1HunfqQxXI0?usp=sharing" title = "EDOME2D4AIM_AFMDD_18.ipynb">EDOME2D4AIM_AFMDD_18.ipynb</a>
+</pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
