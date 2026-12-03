@@ -140,6 +140,16 @@ This book brings tutorials focused on AlphaFold models. Each tutorial describes 
 <a href = "https://colab.research.google.com/drive/1EQto13WaS4bMrIrz_XghRar5_OcSrAFO?usp=sharing" title = "VisData4AIM_AFMDD_14.ipynb">VisData4AIM_AFMDD_14.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1qZdDNUxKOvAWP07Z6A18S8wyrz3b8UNk?usp=sharing" title = "GBT4PLSF_AFMDD_14.ipynb">GBT4PLSF_AFMDD_14.ipynb</a>
 </pre>
+<h3><b>Chapter 15: Histogram Gradient Boosting for AlphaFold</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1aVdk6nHp87KbL8HGl_KU4Q4gYjhODK1_?usp=sharing" title = "BindingDB4AIM_AFMDD_15.ipynb">BindingDB4AIM_AFMDD_15.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1qWI9F7jfdbY5EFSeXxjMu29nX8O2S9Vn?usp=sharing" title = "MVD4AIM_AFMDD_15.ipynb">MVD4AIM_AFMDD_15.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1rkGcQjTfwhvkdVOmJnKIp6eRpKOrxtmX?usp=sharing" title = "BaseX4AIM_AFMDD_15.ipynb">BaseX4AIM_AFMDD_15.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1CWf7v8mKEjWOpm39NZkErmDQhhYP-XqR?usp=sharing" title = "EDOME4AIM_AFMDD_15.ipynb">EDOME4AIM_AFMDD_15.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1mGCMzZVeRpLLmwvaWdbv6oTOI6eaWrk2?usp=sharing" title = "Regressors4PLSF_AFMDD_15.ipynb">Regressors4PLSF_AFMDD_15.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1r2QKvVkzDdUV6U78cfWcwW0hCaNpUBtR?usp=sharing" title = "EDOME2D4AIM_AFMDD_15.ipynb">EDOME2D4AIM_AFMDD_15.ipynb</a>
+</pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
