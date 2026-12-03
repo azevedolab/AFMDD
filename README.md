@@ -132,6 +132,14 @@ This book brings tutorials focused on AlphaFold models. Each tutorial describes 
 <a href = "https://colab.research.google.com/drive/1fdM5mTp3C_fe7sxIPdJcdPN9JNFDat3B?usp=sharing" title = "VisData4AIM_AFMDD_13.ipynb">VisData4AIM_AFMDD_13.ipynb</a>
 <a href = "https://colab.research.google.com/drive/15_nOw8Oj_LH_l-RF5z2o1-9WwHsf6aCL?usp=sharing" title = "BRegressor4PLSF_AFMDD_13.ipynb">BRegressor4PLSF_AFMDD_13.ipynb</a>
 </pre>
+<h3><b>Chapter 14: Gradient-Boosted Trees and AlphaFold for Drug Science</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1g3LCdaMuJhTdXWxaS6HKxe_ZvAmZYvKy?usp=sharing" title = "BindingDB4AIM_AFMDD_14.ipynb">BindingDB4AIM_AFMDD_14.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1mz1w9DxbwsVa6I-_E3dm1Pr_vtUAPv2L?usp=sharing" title = "MVD4AIM_AFMDD_14.ipynb">MVD4AIM_AFMDD_14.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1EQto13WaS4bMrIrz_XghRar5_OcSrAFO?usp=sharing" title = "VisData4AIM_AFMDD_14.ipynb">VisData4AIM_AFMDD_14.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1qZdDNUxKOvAWP07Z6A18S8wyrz3b8UNk?usp=sharing" title = "GBT4PLSF_AFMDD_14.ipynb">GBT4PLSF_AFMDD_14.ipynb</a>
+</pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
