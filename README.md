@@ -188,6 +188,14 @@ This book brings tutorials focused on AlphaFold models. Each tutorial describes 
 <a href = "https://colab.research.google.com/drive/1r8aYw73x2Twng3uksB_uqS1sQRe-0RHx?usp=sharing" title = "VisData4AIM_AFMDD_19.ipynb">VisData4AIM_AFMDD_19.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1Ckk2H7niEKUjKWi5o2rXGh6Tg2OrLvJR?usp=sharing" title = "VRegressor4PLSF_AFMDD_19.ipynb">VRegressor4PLSF_AFMDD_19.ipynb</a>
 </pre>
+<h3><b>Chapter 20: Building Scoring Functions with Stacking Regressor</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1wUQGUGlM3j3gZBfiWqTbSQM1OP5w6-MD?usp=sharing" title = "BindingDB4AIM_AFMDD_20.ipynb">BindingDB4AIM_AFMDD_20.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1WP2SotFuJ8q3HbmiSjfTnIh4TOcNaX8r?usp=sharing" title = "MVD4AIM_AFMDD_20.ipynb">MVD4AIM_AFMDD_20.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1bjuXFzWhruPTRhJISR3pd-PryHWa2Q0D?usp=sharing" title = "VisData4AIM_AFMDD_20.ipynb">VisData4AIM_AFMDD_20.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1wlEHPSp8xhtm3FjPwPCQRHsiWkOGLllc?usp=sharing" title = "StRegressor4PLSF_AFMDD_20.ipynb">StRegressor4PLSF_AFMDD_20.ipynb</a>
+</pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
