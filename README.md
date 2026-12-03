@@ -94,6 +94,16 @@ This book brings tutorials focused on AlphaFold models. Each tutorial describes 
 <a href = "https://colab.research.google.com/drive/1sjgZVMki2cmSz1pg41WNQeJXUybxE2ks?usp=sharing" title = "Regressors4PLSF_AFMDD_09.ipynb">Regressors4PLSF_AFMDD_09.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1qREJfWa-vg7pdd5-j5OoD-vb8MS6yWpX?usp=sharing" title = "EDOME2D4AIM_AFMDD_09.ipynb">EDOME2D4AIM_AFMDD_09.ipynb</a>
 </pre>
+<h3><b>Chapter 10: Bayesian Regression to Predict CDK19 Inhibition</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/14PoL3JIgSdmL2GOJriHHl7RmlhsN7ejR?usp=sharing" title = "BindingDB4AIM_AFMDD_10.ipynb">BindingDB4AIM_AFMDD_10.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1L-EK-Y0NA0wWi6jbz0ayEtx6Qryy9bVd?usp=sharing" title = "MVD4AIM_AFMDD_10.ipynb">MVD4AIM_AFMDD_10.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1RoBq630899mrVMkui2Nd_QQHjIu1Ez9q?usp=sharing" title = "BaseX4AIM_AFMDD_10.ipynb">BaseX4AIM_AFMDD_10.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1co-1Z98-G8uIk85RxPeT-nflbxEG2ibn?usp=sharing" title = "EDOME4AIM_AFMDD_10.ipynb">EDOME4AIM_AFMDD_10.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1bmtYNffcIOq0pqLdB9sGLgy7iWQMI74o?usp=sharing" title = "Regressors4PLSF_AFMDD_10.ipynb">Regressors4PLSF_AFMDD_10.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1nvJxEwaMH62U_m5Twlc7Cji5-fLfBsco?usp=sharing" title = "EDOME2D4AIM_AFMDD_10.ipynb">EDOME2D4AIM_AFMDD_10.ipynb</a>
+</pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
