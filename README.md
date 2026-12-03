@@ -180,6 +180,14 @@ This book brings tutorials focused on AlphaFold models. Each tutorial describes 
 <a href = "https://colab.research.google.com/drive/1TkxEDPmj-D93SaFuexOHKF68v8FKl9kc?usp=sharing" title = "Regressors4PLSF_AFMDD_18.ipynb">Regressors4PLSF_AFMDD_18.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1YXy4EfOF4thBBRIb_Nmzy1HunfqQxXI0?usp=sharing" title = "EDOME2D4AIM_AFMDD_18.ipynb">EDOME2D4AIM_AFMDD_18.ipynb</a>
 </pre>
+<h3><b>Chapter 19: Voting Regressor for AlphaFold Models</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1estqlYIDla6Tu5LUHxFWNt86BHzc4m4g?usp=sharing" title = "BindingDB4AIM_AFMDD_19.ipynb">BindingDB4AIM_AFMDD_19.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1fNfe6z15E2WUuDmmsDM2G6ze4Ae4t5OP?usp=sharing" title = "MVD4AIM_AFMDD_19.ipynb">MVD4AIM_AFMDD_19.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1r8aYw73x2Twng3uksB_uqS1sQRe-0RHx?usp=sharing" title = "VisData4AIM_AFMDD_19.ipynb">VisData4AIM_AFMDD_19.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1Ckk2H7niEKUjKWi5o2rXGh6Tg2OrLvJR?usp=sharing" title = "VRegressor4PLSF_AFMDD_19.ipynb">VRegressor4PLSF_AFMDD_19.ipynb</a>
+</pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
