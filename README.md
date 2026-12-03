@@ -104,6 +104,16 @@ This book brings tutorials focused on AlphaFold models. Each tutorial describes 
 <a href = "https://colab.research.google.com/drive/1bmtYNffcIOq0pqLdB9sGLgy7iWQMI74o?usp=sharing" title = "Regressors4PLSF_AFMDD_10.ipynb">Regressors4PLSF_AFMDD_10.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1nvJxEwaMH62U_m5Twlc7Cji5-fLfBsco?usp=sharing" title = "EDOME2D4AIM_AFMDD_10.ipynb">EDOME2D4AIM_AFMDD_10.ipynb</a>
 </pre>
+<h3><b>Chapter 11: Predicting Affinity with Random Forest Regressor</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1XrKCs_lz1Xv_e2ltVz6CeBGpVPP-fl_4?usp=sharing" title = "BindingDB4AIM_AFMDD_11.ipynb">BindingDB4AIM_AFMDD_11.ipynb</a>
+<a href = "https://colab.research.google.com/drive/19IOQWopDgEWls4mFKqoGtkZWSGZt50FB?usp=sharing" title = "MVD4AIM_AFMDD_11.ipynb">MVD4AIM_AFMDD_11.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1sIUBiaUv8Gp_VbQd-LGx9t5EIWRkqvhy?usp=sharing" title = "BaseX4AIM_AFMDD_11.ipynb">BaseX4AIM_AFMDD_11.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1fjd_YDl68t2i4kIZpxtwZa3yozFmQoxI?usp=sharing" title = "EDOME4AIM_AFMDD_11.ipynb">EDOME4AIM_AFMDD_11.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1n6oCxe8qOPNtOGyVZZlITQoA097zNtkA?usp=sharing" title = "Regressors4PLSF_AFMDD_11.ipynb">Regressors4PLSF_AFMDD_11.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1siCcFX1mWZrA-3P7JSB8PToIjSJmY4p6?usp=sharing" title = "EDOME2D4AIM_AFMDD_11.ipynb">EDOME2D4AIM_AFMDD_11.ipynb</a>
+</pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
