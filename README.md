@@ -196,6 +196,14 @@ This book brings tutorials focused on AlphaFold models. Each tutorial describes 
 <a href = "https://colab.research.google.com/drive/1bjuXFzWhruPTRhJISR3pd-PryHWa2Q0D?usp=sharing" title = "VisData4AIM_AFMDD_20.ipynb">VisData4AIM_AFMDD_20.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1wlEHPSp8xhtm3FjPwPCQRHsiWkOGLllc?usp=sharing" title = "StRegressor4PLSF_AFMDD_20.ipynb">StRegressor4PLSF_AFMDD_20.ipynb</a>
 </pre>
+<h3><b>Chapter 21: A Roadmap to Predict Binding Affinity with AlphaFold</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1_Sie52YE_OQMNU29yj5X-Z-8jNtjhbNK?usp=sharing" title = "BindingDB4AIM_AFMDD_21.ipynb">BindingDB4AIM_AFMDD_21.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1uzWoZw8PcRwMvwmIL-Q9N__WtA3VF2o9?usp=sharing" title = "MVD4AIM_AFMDD_21.ipynb">MVD4AIM_AFMDD_21.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1gq_J0v3ZsSn7k30zzqlz2h5y3KTb4uJZ?usp=sharing" title = "VisData4AIM_AFMDD_21.ipynb">VisData4AIM_AFMDD_21.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1cgvjt-mXPNAq-OsYLj7EH3dDr_XhnaoB?usp=sharing" title = "PyTorch4PLSF_AFMDD_21.ipynb">PyTorch4PLSF_AFMDD_21.ipynb</a>
+</pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
