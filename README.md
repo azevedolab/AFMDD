@@ -1,5 +1,4 @@
-# AFMDD
-<br><b>AlphaFold Models in Drug Discovery</b></br>
+# AlphaFold Models in Drug Discovery
 Editor: <a href="https://www.scopus.com/authid/detail.uri?authorId=7006435557" title = "Scopus ID: 7006435557">Dr. Walter Filgueira de Azevedo, Jr.</a> Proposed date: January 31, 2027.
 <br> </br>
 AlphaFold is a major game changer in the study of computational models of protein structures. This technique employs deep learning methods to build 3D models of proteins based on their primary sequence. This influential work in computational biology received recognition through the Nobel Prize in Chemistry in 2024.
