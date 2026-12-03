@@ -1,9 +1,8 @@
 # AlphaFold Models in Drug Discovery
 Editor: <a href="https://www.scopus.com/authid/detail.uri?authorId=7006435557" title = "Scopus ID: 7006435557">Dr. Walter Filgueira de Azevedo, Jr.</a> Proposed date: January 31, 2027.
 <br> </br>
-AlphaFold is a major game changer in the study of computational models of protein structures. This technique employs deep learning methods to build 3D models of proteins based on their primary sequence. This influential work in computational biology received recognition through the Nobel Prize in Chemistry in 2024.
-The AlphaFold revolution has benefited from biological data provided by genome and proteome projects. The structural data available for protein structures is the source of training sets employed in the AlphaFold approach. AlphaFold populates unexplored areas of the protein structure space, which furnishes material to expand the number of drug targets available for docking simulations.
-This book brings tutorials focused on AlphaFold models. Each tutorial describes the development of machine learning models to predict binding affinity based on the atomic coordinates of protein-ligand complexes. All complexes employ AlphaFold models for the protein part. Docking simulations generate the coordinates of the ligands bound to the protein targets. All codes and datasets discussed in this book are available here.
+AlphaFold is a revolution in models of protein structures. This technique uses deep learning to build 3D models. This influential work received the Nobel Prize in Chemistry in 2024. The AlphaFold revolution has benefited from biological data provided by genome and proteome projects. AlphaFold populates unexplored areas of the protein structure space, which furnishes material to expand the number of drug targets available for docking simulations. 
+This book brings tutorials focused on AlphaFold models. Each tutorial describes machine learning models to predict binding affinity based on the atomic coordinates of protein-ligand complexes. All complexes employ an AlphaFold model for Cyclin-Dependent Kinase 19 (CDK19). Docking simulations generated the coordinates of the ligands bound to CDK19. All codes and datasets discussed in this book are available here.
 <br> </br>
 <h2>Chapters</h2>
 <h3><b>Chapter 01: Combining Scikit-Learn Regressors and AlphaFold</b></h3>
