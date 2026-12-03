@@ -114,6 +114,16 @@ This book brings tutorials focused on AlphaFold models. Each tutorial describes 
 <a href = "https://colab.research.google.com/drive/1n6oCxe8qOPNtOGyVZZlITQoA097zNtkA?usp=sharing" title = "Regressors4PLSF_AFMDD_11.ipynb">Regressors4PLSF_AFMDD_11.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1siCcFX1mWZrA-3P7JSB8PToIjSJmY4p6?usp=sharing" title = "EDOME2D4AIM_AFMDD_11.ipynb">EDOME2D4AIM_AFMDD_11.ipynb</a>
 </pre>
+<h3><b>Chapter 12: Extra Trees Regressor for AlphaFold Models</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1J_QOv6wPyHSq-vUJiEBjENG8X4OvrkX7?usp=sharing" title = "BindingDB4AIM_AFMDD_12.ipynb">BindingDB4AIM_AFMDD_12.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1EatGdzpwqR9rteCoZOrxQIFjz8rOS6xo?usp=sharing" title = "MVD4AIM_AFMDD_12.ipynb">MVD4AIM_AFMDD_12.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1v47znRHd2gmo9pDMIvQgWUaiNQqdzq89?usp=sharing" title = "BaseX4AIM_AFMDD_12.ipynb">BaseX4AIM_AFMDD_12.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1EhCdU0HiB_oy60mx5OxA08ETkqwKY4x0?usp=sharing" title = "EDOME4AIM_AFMDD_12.ipynb">EDOME4AIM_AFMDD_12.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1Swf0O-HQYTSHYcw6QaQf8HVCd_3iFSMX?usp=sharing" title = "Regressors4PLSF_AFMDD_12.ipynb">Regressors4PLSF_AFMDD_12.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1FOfYDFTAmtAy0ZyG4LJijVwjwJb9lIgV?usp=sharing" title = "EDOME2D4AIM_AFMDD_12.ipynb">EDOME2D4AIM_AFMDD_12.ipynb</a>
+</pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
