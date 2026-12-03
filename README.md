@@ -75,6 +75,15 @@ This book brings tutorials focused on AlphaFold models. Each tutorial describes 
 <a href = "https://colab.research.google.com/drive/1kcwgcYPUg0Kkw_OuUTCx6e6gSDiXyA0L?usp=sharing" title = "Regressors4PLSF_AFMDD_07.ipynb">Regressors4PLSF_AFMDD_07.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1tdlu2W9s5PG-QrQSZv1H6Q49mm0jpaRt?usp=sharing" title = "EDOME2D4AIM_AFMDD_07.ipynb">EDOME2D4AIM_AFMDD_07.ipynb</a>
 </pre>
+<h3><b>Chapter 08: Regularized Linear Regressors for AlphaFold Models</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1-7SYrOGRwogABIoNE-UiB99307FBeTZR?usp=sharing" title = "BindingDB4AIM_AFMDD_08.ipynb">BindingDB4AIM_AFMDD_08.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1wLKsGwXY4wVZd0yb0nBPvQ8j0ehe8JGM?usp=sharing" title = "MVD4AIM_AFMDD_08.ipynb">MVD4AIM_AFMDD_08.ipynb</a>
+<a href = "https://colab.research.google.com/drive/11E-bn0Wp67-8_Phk3emHhyFWPb6einu_?usp=sharing" title = "VisData4AIM_AFMDD_08.ipynb">VisData4AIM_AFMDD_08.ipynb</a>
+<a href = "https://colab.research.google.com/drive/15ndZr4sMSTIhcGL_HvrJazd2zVPz3TPF?usp=sharing" title = "RLRegressors4PLSF_AFMDD_08.ipynb">RLRegressors4PLSF_AFMDD_08.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1VTUltV-cbhB9mrdbgynAdlpa_z42KEp-?usp=sharing" title = "StRegressor4PLSF_ AFMDD_08.ipynb">StRegressor4PLSF_ AFMDD_08.ipynb</a>
+</pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
