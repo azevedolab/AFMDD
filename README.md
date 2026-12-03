@@ -84,6 +84,16 @@ This book brings tutorials focused on AlphaFold models. Each tutorial describes 
 <a href = "https://colab.research.google.com/drive/15ndZr4sMSTIhcGL_HvrJazd2zVPz3TPF?usp=sharing" title = "RLRegressors4PLSF_AFMDD_08.ipynb">RLRegressors4PLSF_AFMDD_08.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1VTUltV-cbhB9mrdbgynAdlpa_z42KEp-?usp=sharing" title = "StRegressor4PLSF_ AFMDD_08.ipynb">StRegressor4PLSF_ AFMDD_08.ipynb</a>
 </pre>
+<h3><b>Chapter 09: Stacking Robust Regressors to Calculate Affinity</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1E4vGbDacQdTKac-uQwTZeWWhLVspIca5?usp=sharing" title = "BindingDB4AIM_AFMDD_09.ipynb">BindingDB4AIM_AFMDD_09.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1bx7D5MFBCID7e4CpactaltbUhVfpC_Oo?usp=sharing" title = "MVD4AIM_AFMDD_09.ipynb">MVD4AIM_AFMDD_09.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1rDiH9wcWqEkDgCSYLpC1kuifKtHf6MtD?usp=sharing" title = "BaseX4AIM_AFMDD_09.ipynb">BaseX4AIM_AFMDD_09.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1tdzrxi0yb6wlVpo36KJQtTSJ6T91YZbP?usp=sharing" title = "EDOME4AIM_AFMDD_09.ipynb">EDOME4AIM_AFMDD_09.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1sjgZVMki2cmSz1pg41WNQeJXUybxE2ks?usp=sharing" title = "Regressors4PLSF_AFMDD_09.ipynb">Regressors4PLSF_AFMDD_09.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1qREJfWa-vg7pdd5-j5OoD-vb8MS6yWpX?usp=sharing" title = "EDOME2D4AIM_AFMDD_09.ipynb">EDOME2D4AIM_AFMDD_09.ipynb</a>
+</pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
