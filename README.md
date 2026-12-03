@@ -160,6 +160,21 @@ This book brings tutorials focused on AlphaFold models. Each tutorial describes 
 <a href = "https://colab.research.google.com/drive/17wpYY7XjOuk536idqmjD5sWXfFCQy8QK?usp=sharing" title = "Regressors4PLSF_AFMDD_16.ipynb">Regressors4PLSF_AFMDD_16.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1szxAdIhB-pixWYg66FWGhN2XzNYkmZKE?usp=sharing" title = "EDOME2D4AIM_AFMDD_16.ipynb">EDOME2D4AIM_AFMDD_16.ipynb</a>
 </pre>
+
+
+<h3><b>Chapter 17: XGBoost for Scoring Function Development</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/1lBeRcMP79FeKIPm44LkiK-An3QM2CesS?usp=sharing" title = "BindingDB4AIM_AFMDD_17.ipynb">BindingDB4AIM_AFMDD_17.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1GF4oez54AoTChJUV1vEdipM3iUXA6_tB?usp=sharing" title = "MVD4AIM_AFMDD_17.ipynb">MVD4AIM_AFMDD_17.ipynb</a>
+<a href = "https://colab.research.google.com/drive/14pOprAffgInhSOMsa_7HFCqhqocexOzZ?usp=sharing" title = "BaseX4AIM_AFMDD_17.ipynb">BaseX4AIM_AFMDD_17.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1tTG7kjverRI_Ai8nIgEbIqXWViF52Voz?usp=sharing" title = "EDOME4AIM_AFMDD_17.ipynb">EDOME4AIM_AFMDD_17.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1Mgc0C7DOOMxmUFIl8vCdYaTqV_a9WQMR?usp=sharing" title = "Regressors4PLSF_AFMDD_17.ipynb">Regressors4PLSF_AFMDD_17.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1cvzZtbChwigqEJ98FmfqIL33Wh4wRqUy?usp=sharing" title = "EDOME2D4AIM_AFMDD_17.ipynb">EDOME2D4AIM_AFMDD_17.ipynb</a>
+</pre>
+
+
+
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
