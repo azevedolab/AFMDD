@@ -150,6 +150,16 @@ This book brings tutorials focused on AlphaFold models. Each tutorial describes 
 <a href = "https://colab.research.google.com/drive/1mGCMzZVeRpLLmwvaWdbv6oTOI6eaWrk2?usp=sharing" title = "Regressors4PLSF_AFMDD_15.ipynb">Regressors4PLSF_AFMDD_15.ipynb</a>
 <a href = "https://colab.research.google.com/drive/1r2QKvVkzDdUV6U78cfWcwW0hCaNpUBtR?usp=sharing" title = "EDOME2D4AIM_AFMDD_15.ipynb">EDOME2D4AIM_AFMDD_15.ipynb</a>
 </pre>
+<h3><b>Chapter 16: AdaBoost Regressor to Predict Affinity</b></h3>
+<b>Jupyter Notebooks (Google Colab)</b>
+<pre>
+<a href = "https://colab.research.google.com/drive/14zfT0p68pbPprD0HcBX_p9YX_18bH7fh?usp=sharing" title = "BindingDB4AIM_AFMDD_16.ipynb">BindingDB4AIM_AFMDD_16.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1G5LJxhgprw5Omc1x-7XwRPxlLvZnWmaO?usp=sharing" title = "MVD4AIM_AFMDD_16.ipynb">MVD4AIM_AFMDD_16.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1KxNq5edCqZdxm53Tt1Mw7bgl_kl3LiQE?usp=sharing" title = "BaseX4AIM_AFMDD_16.ipynb">BaseX4AIM_AFMDD_16.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1CmiuGwpDgzB5Tscu0W9UcBjKjNEf3Ihx?usp=sharing" title = "EDOME4AIM_AFMDD_16.ipynb">EDOME4AIM_AFMDD_16.ipynb</a>
+<a href = "https://colab.research.google.com/drive/17wpYY7XjOuk536idqmjD5sWXfFCQy8QK?usp=sharing" title = "Regressors4PLSF_AFMDD_16.ipynb">Regressors4PLSF_AFMDD_16.ipynb</a>
+<a href = "https://colab.research.google.com/drive/1szxAdIhB-pixWYg66FWGhN2XzNYkmZKE?usp=sharing" title = "EDOME2D4AIM_AFMDD_16.ipynb">EDOME2D4AIM_AFMDD_16.ipynb</a>
+</pre>
 <br> </br>
 <h2><a href = "https://github.com/azevedolab/Bio" title = "Bio (Prof. Walter Filgueira de Azevedo, Jr.)"> Bio </a> </h2> 
 <a href="https://scholar.google.com/citations?user=HWwJXJUAAAAJ" title = "Link to Google Scholar">
